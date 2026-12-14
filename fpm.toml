@@ -1,0 +1,23 @@
+name = "fPortfolioOpt"
+version = "0.1.0"
+license = "MIT"
+author = "Fortran translation of PyPortfolioOpt (Robert Andrew Martin)"
+description = "Financial portfolio optimization in modern Fortran: a translation of PyPortfolioOpt"
+keywords = ["finance", "portfolio", "optimization", "markowitz", "black-litterman", "hrp"]
+
+[build]
+auto-executables = false
+auto-tests = true
+auto-examples = true
+
+[library]
+source-dir = "src"
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
+
+[dependencies]
+daqp-fortran = { git = "https://github.com/jacobwilliams/daqp-fortran", rev = "318bfb6c55e6992c136a0bb5bf89df7b4c0ba177" }
+slsqp = { git = "https://github.com/jacobwilliams/slsqp", tag = "1.6.2" }

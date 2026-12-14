@@ -1,0 +1,8 @@
+build/
+*.mod
+*.o
+*.exe
+*.gp
+*.dat
+*.png
+weights.csv
